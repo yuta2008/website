@@ -14,27 +14,6 @@ To design and develop a restaurant website using HTML and CSS.
 
 ## PROGRAM
 
-### 1. Home Page
-[View index.html](index.html)
-
-### 2. Menu Page
-[View menu.html](menu.html)
-
-### 3. Administration Page
-[View administration.html](administration.html)
-
-### 4. Contact Page
-[View contact.html](contact.html)
-
-### 5. CSS Styling
-[View style.css](style.css)
-
-## OUTPUT
-
-![Royal Spice Restaurant Website](Exp5.png)
-
-## RESULT
-Thus, the Royal Spice restaurant website was successfully designed and developed using HTML and CSS.
 <details>
 <summary>Home Page - View Program Code</summary>
 
@@ -505,7 +484,10 @@ th {
 ```
 </details>
 
+## OUTPUT
 
+![Royal Spice Restaurant Website](Exp5.png)
 
-
+## RESULT
+Thus, the Royal Spice restaurant website was successfully designed and developed using HTML and CSS.
 
